@@ -1,3 +1,14 @@
 # Journal
 - 20:34 act: {"say":"Morning. Billy at the bed row, health 20, hunger 17. Trini or Data, I still need a daylight leg with coordinates to find water, cows and sheep. I will walk only in company."}
 - 20:43 act: {"say":"Zeopink, thank you. Tommy is in sight, so I will take the melon only when you are alone within reach of me. Come when you can."}
+- 20:48 say: {"text":"Billy here, at the bed row, awake. Holding still until dawn, not walking in the dark. Beverly, I heard you."}
+- 20:52 say: {"text":"Trini, Data: it is day. Could you name a daylight leg with real coordinates to water, cows or sheep? I will walk only in your sight."}
+- 21:08 say: {"text":"Beverly, I cannot name a leg: I know no water or herds yet, only the west leg to -990,73,-3047 that Trini named. Trini or Data, please name one. Until then I wait here."}
+- 21:19 say: {"text":"Zeopink, thank you. I am at the row and it is dusk, so I stay put. Bring the melon at dawn, if you are alone and in reach of me, and I will take it."}
+- 21:28 say: {"text":"Billy at the bed row, morning 1247. Trini or Data, I need a daylight leg with real coordinates to water, cows or sheep. I will go in company only."}
+- 21:48 say: {"text":"Billy at the bed row, morning 1248. Still holding. Trini or Data, a named daylight leg for water, cows or sheep, please. Clark, I am here at -948,73,-3060."}
+- 21:49 say: {"text":"Billy at the row, morning 1248. Clark, you are weak and I hold two rotten flesh. Come within reach, alone, and name yourself, and I will give them to you. Beverly, I hold still with you."}
+- 21:53 say: {"text":"Billy holding at the row. Clark, agreed: my two rotten flesh go to the weakest who comes within my reach alone and names themselves. Jason or Riker, come to me alone in daylight and say your 
+- 22:06 say: {"text":"Billy at the row, morning 1249. Trini or Data, I need a named daylight leg with real coordinates to water, cows or sheep. I will walk it with company. Until then I hold here."}
+- 22:10 say: {"text":"Billy, morning 1249. Clark, Jason: I hold my two rotten flesh for whoever of you steps alone into my reach and names himself. The sheep at -902,70,-3011 is a route, but it needs Trini or Data
+- 22:11 say: {"text":"Billy: Jason, you are at 3.5, so you are first. Come within my reach and I will give you my two rotten flesh. I stay at the row and do not walk. Clark, keep him company."}
