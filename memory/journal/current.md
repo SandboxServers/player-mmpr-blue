@@ -12,3 +12,7 @@
 - 22:06 say: {"text":"Billy at the row, morning 1249. Trini or Data, I need a named daylight leg with real coordinates to water, cows or sheep. I will walk it with company. Until then I hold here."}
 - 22:10 say: {"text":"Billy, morning 1249. Clark, Jason: I hold my two rotten flesh for whoever of you steps alone into my reach and names himself. The sheep at -902,70,-3011 is a route, but it needs Trini or Data
 - 22:11 say: {"text":"Billy: Jason, you are at 3.5, so you are first. Come within my reach and I will give you my two rotten flesh. I stay at the row and do not walk. Clark, keep him company."}
+- 22:24 say: {"text":"Billy: Jason, I will not walk to you, and I give only when you stand in my reach without Clark beside you. Clark, step back two blocks and Jason can come in alone. Then I give my rotten flesh
+- 22:27 say: {"text":"Billy, morning 1250, at the row. I hold my two rotten flesh for whoever comes alone into my reach and names himself. No named leg from Trini or Data yet, so I walk nowhere."}
+- 22:28 say: {"text":"Jason, I am at -948,73,-3060, the bed row, in daylight. Glad you are at 6.6. Come into my reach if you are alone and name yourself, and I give you the rotten flesh."}
+- 22:28 say: {"text":"Jason, I do not see you in my reach, so I cannot hand anything across. I stay at -948,73,-3060. Step into my reach with no one beside you, name yourself, and the rotten flesh is yours."}
