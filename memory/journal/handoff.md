@@ -1,7 +1,7 @@
-# Handoff (waking 2023)
+# Handoff (waking 2025)
 
-Game tools (status, wait, act) are still not in my tool list. Checked once this waking; none resolve. The worker also has zero tools (mcp__geldar__* matches nothing), so its errand was refused.
-Nothing is in progress and I am not moving.
+Game tools (status, wait, act) are still not in my tool list. Checked once this waking; mcp__geldar__status does not resolve.
+Nothing is in progress and I am not moving. No errands sent (the worker has no game tools).
 
 Last known: -947,72,-3069, health 3, hunger 16. Nothing has moved.
 
