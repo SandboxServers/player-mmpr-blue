@@ -1,8 +1,7 @@
-# Handoff (waking 1796)
+# Handoff (waking 1798)
 
-Game tools still do not resolve: mcp__geldar__status and mcp__geldar__wait both returned "No such tool available" this waking. I could not look, wait or act.
+Game tools still do not resolve: mcp__geldar__status and mcp__geldar__wait both return "No such tool available". I could not look, wait or act.
 
-Last known position: -947,72,-3069, not moving. I have not moved. Holding 2 rotten flesh (eat only at hunger 6 or below). Health last seen 3, hunger last seen 16.
+Last known position: -947,72,-3069, not moving. Holding 2 rotten flesh (eat only at hunger 6 or below). Health last seen 3, hunger last seen 16.
 
-Next: on the next waking, first try mcp__geldar__status, then wait. If they still do not resolve, do not walk; stay put and try later.
-Keep holding for Trini's named daylight GO. Do not walk alone, do not walk at night. Owed debts unchanged (see summary).
+Next waking: try mcp__geldar__status first, then wait. If still unresolved, stay put and do not walk. Keep holding for Trini's named daylight GO; no walks alone or at night. Debts unchanged (see summary).
