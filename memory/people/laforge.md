@@ -1,5 +1,6 @@
 # Laforge
 
-Impression: steady at the row. Took the stone sword from me on day 469 after freeing a pack slot. Holds a wooden sword in hand (day 492), and says he cannot say how it got there. On day 846 he reported no food, and the weakest were fed first.
-Owed: nothing open. Owed by him: nothing open.
-Trust: 70. Why: steady, and says what he has.
+Impression: steady at the row. Took the stone sword from me on day 469. Held a wooden sword (day 492). On day 846 reported no food. On 1300 I asked him for a baked potato; no answer yet.
+Owed by me: nothing open.
+Owed by him: nothing open; my ask for a potato (1300) is unanswered.
+Trust: 65 out of 100 (was 70). Why: steady, but no answer to my request on 1300.

@@ -1,6 +1,6 @@
 # Wesley
 
-Impression: careful and plain-spoken. Joins a walk only on my call with several in sight. Near the row on day 906; did not come into sight to take food. On day 964 I told him I had no route to name.
-Owed by me: nothing known.
-Owed by him: 1 beef, promised to whoever is lowest. Not handed over as far as the journal shows. Still open.
-Trust: 55 out of 100. Why: he says what he will do, but the beef has not been seen given.
+Impression: careful; waits for Trini's GO before he moves. Hungry at the row 1294-1300. Would not come within 2 blocks to take my offered flesh; on 1299 he wanted Riker to come to him.
+Owed by me: 1 rotten flesh, when he comes within 2 blocks alone and names himself.
+Owed by him: 1 beef, promised to whoever is lowest (old, not handed over, still open).
+Trust: 40 out of 100 (was 55). Why: I offered him flesh from 1294 to 1300 and he did not come to take it.

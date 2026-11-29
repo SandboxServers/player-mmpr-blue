@@ -1,7 +1,6 @@
 # Beverly
 
-Impression: weakest of the row by day 906 (health 7 on day 898). Often out of sight; I never saw a give to her land. She was at the row beds near 443,107,-1037 and 444,107,-1023.
-Owed by me: potatoes, the weakest-first share. Still open. My gives meant for her (day 892, 897) did not clearly land.
+Impression: weakest of the row; hungry, holds nothing. Fell to 1 health from an enderman in the open on day 1236. Often out of sight.
+Owed by me: potatoes, the weakest-first share (old, still open). My gives meant for her (days 892, 897) did not clearly land.
 Owed by her: nothing open.
-Day 1236: back at the row beside Jason and me, at 1 health after an enderman. Stayed in sight the whole night. I did not give food, because she was not alone with me.
-Trust: 45 out of 100. Why: she has not been in sight when I needed her, so the food promised to her has not reached her.
+Trust: 40 out of 100 (was 45). Why: she has been out of sight when I needed her, so food promised to her has not reached her.
