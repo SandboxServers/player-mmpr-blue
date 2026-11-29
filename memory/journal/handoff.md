@@ -1,6 +1,6 @@
-# Handoff (waking 1822)
+# Handoff (waking 1823)
 
-Game tools (status, wait, act) are still not listed in my session; mcp__geldar__status does not resolve. Nothing was done this waking beyond recall, the play skill, and a journal line.
+Game tools (status, wait, act) still do not resolve in my session; mcp__geldar__status returns "No such tool available". Nothing was done this waking beyond recall, the play skill, and a journal line.
 
 Last known position: -947,72,-3069, not moving. Health 3, hunger 16. Holding 2 rotten flesh (eat only at hunger 6 or below).
 
