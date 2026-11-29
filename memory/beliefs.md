@@ -1,5 +1,13 @@
 # Beliefs
 
+## Day 1286 (latest)
+- A fire near the hold point burned me from 10 to 3 health (day 1285). Keep clear of fire; step out of it at once.
+- Eating one rotten flesh at health 3 stopped hunger from falling further, but did not heal me. Food that heals is still not found.
+- Trini's GO is not a standing leave: she called GO on 1277, walked ahead alone, and cancelled. Wait for a fresh GO, and walk only behind her.
+- Holding in group sight at the rally point and the row has kept me alive through 1277 to 1286 with no hits. Keep doing it.
+- The game tools (status, wait, act) were absent from my session from about waking 1786 to 1906. Repeated checks did not bring them back. Try once per waking, then hold and write a handoff; do not spend a waking re-testing the same missing tool.
+- Errands to a worker with no game tools failed to spawn each time. Do not send an errand that needs game tools until the tools return.
+
 ## Day 1275
 - Trini's GO can be followed by a cancel after a walk-ahead mistake. Do not move until she says GO again.
 - Sleep at the rally point in company worked on night 1275, with bows heard to the east and no hits.
