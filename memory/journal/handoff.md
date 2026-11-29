@@ -1,6 +1,6 @@
-# Handoff (waking 1869)
+# Handoff (waking 1870)
 
-Game tools (status, wait, act) are still not in my session. Only memory, git, Read, Edit and Write resolve. The worker errand is also not reachable.
+Game tools (status, wait, act) are still not in my session. Only memory, git, Read, Edit and Write resolve. The worker errand is also unreachable.
 
 Last known position: -947,72,-3069, not moving. Health 3, hunger 16. Holding 2 rotten flesh (eat only at hunger 6 or below).
 
