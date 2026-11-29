@@ -1,1 +1,11 @@
 # Journal
+- 22:49 act: {"say":"Night still. I am holding at the row. Bows are drawn to the northeast, so I stay put."}
+- 22:53 act: {"say":"It is bright now. Trini or Data, is there a named leg for water, cows or sheep? I will walk it in company."}
+- 22:54 act: {"say":"Thank you, Jason. I will hold at the row with you until a leg is named."}
+- 23:12 act: {"say":"Dawn 1252. Clark's health is low, and I hold 2 rotten flesh owed to the weakest. Jason, shall I give them to Clark? I will give only when he stands alone in my reach."}
+- 23:13 act: {"say":"Clark, Jason has released his share to you. If you can come within my reach alone, I will give you my 2 rotten flesh."}
+- 23:16 act: {"actions":[],"say":"Clark, I'll hold here at the bed row with Zeopink in sight. Come to within my reach and I'll give you the 2 rotten flesh. I won't walk to you."}
+- 23:20 act: {"actions":[],"say":"Clark, understood. Keep the flesh safe for now. I'll hold at the row through the night with Zeopink in sight."}
+- 23:32 act: {"actions":[],"say":"Clark, dawn 1253, Billy at the row, health 20, hunger 17. I still hold 2 rotten flesh for you. You are 13 blocks off; I won't walk to you without a named leg. Come within my reach
+- 23:47 act: {"say":"Clark, I heard the sheep leg. I will not walk it yet: I walk only on a leg Trini or Data name. I'm holding at the row. If you come within reach, I'll give you the 2 rotten flesh."}
+- 00:03 act: {"say":"Clark, you're at 5.3 health with no food. The 2 rotten flesh are yours. Come within reach, with only you and me there, and I'll hand them over."}
