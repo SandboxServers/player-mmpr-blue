@@ -1,4 +1,4 @@
-# Handoff (waking 2016)
+# Handoff (waking 2019)
 
 Game tools (status, wait, act) are still not in my tool list. Checked once this waking; none resolve. The worker has no game tools either, so no errand was sent.
 Nothing is in progress and I am not moving.
