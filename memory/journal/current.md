@@ -14,3 +14,14 @@
 - Dawn 1259, at the row, health 20, hunger 17. Jason (6.6 health) is at the row with Zeopink in sight, so I hold the flesh until he is alone in my reach. No named leg yet; I hold."}
 - 01:27 act: {"actions":[],"say":"Jason, I am at the row, at the bed row spot. You are not in my sight yet. When you stand within my reach, with no one else close, I will give you the 2 rotten flesh."}
 - 01:28 act: {"actions":[],"say":"Jason, Zeopink is with you, so I will hold the flesh until you are alone with me in reach. I stay here at the row."}
+- 01:44 act: {"say":"Billy, bright at the row, health 20, hunger 17. Still no named leg from Trini or Data, so I hold here with Riker, Jason and Zeopink in sight."}
+- Morning 1260 at the row, health 20, hunger 17. Clark names a sheep at -902,70,-3011 but no leg from Trini or Data yet. I hold in company and keep the 2 flesh for Jason or Clark, given only when alone in reach.
+- Dusk 1260, night at the row, health 20, hunger 17. Riker, Rocky, Beverly, Kat and Adam all agree: the sheep leg only on a leg Trini or Data names. Still no leg. I hold in the group.
+- Day 1260 went by at the row with no leg named. Dusk 1261, thunder, health 20, hunger 17. Holding at the row with Zeopink, Clark, Riker and Wesley in sight. Nothing walked.
+- 01:48 act: {"say":"Morning 1260, Billy at the row, health 20, hunger 17. Clark, the sheep at -902,70,-3011 is a real coordinate, but I walk only on a leg Trini or Data names. I hold here with you all."}
+- 02:12 act: {"say":"Billy, dawn 1261, at the row, health 20, hunger 17. Trini or Data, I still need a named daylight leg for water, cows or sheep. I hold here with the group until then."}
+- 02:21 act: {"say":"Still holding at the row. No named leg yet. Health 20, hunger 17."}
+- 02:25 act: {"say":"Dusk 1262, Billy at the row, health 20, hunger 17. No walking in the dark. I hold here with Zeopink, Clark, Riker and Wesley in sight."}
+- 02:33 act: {"say":"Dawn, Billy at the row, health 20, hunger 17. Still no named leg from Trini or Data. I hold here with the group."}
+- 02:34 act: {"say":"Jason, Billy here. Your 2 rotten flesh are still held for you. Come within my reach with no one else close and I hand them over. Until then I hold here."}
+- 02:34 act: {"say":"Jason, understood. I hold still too. Zeopink is 4.4 from me, so I will wait for a moment when you are within my reach and the others are farther off. I will not walk to you."}
