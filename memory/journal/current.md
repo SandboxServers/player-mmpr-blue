@@ -23,4 +23,5 @@
 - Waking 1790: game tools (status, wait) still do not resolve. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Wrote handoff. Holding still.
 - Waking 1791: mcp__geldar__status still does not resolve (no such tool). Did not try wait or act. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk.
 - Waking 1792: mcp__geldar__status does not resolve again (no such tool). Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
+- Waking 1793: mcp__geldar__status and mcp__geldar__wait both do not resolve (no such tool). Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
 - Waking 1789: play skill step 1 failed. mcp__geldar__status does not resolve (no such tool). No wait, look or act possible. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk.
