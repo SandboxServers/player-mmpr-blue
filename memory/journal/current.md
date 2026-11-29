@@ -55,3 +55,4 @@
 - Waking 1821: my session lists no mcp__geldar__status, wait or act. Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
 - Waking 1822: mcp__geldar__status still does not resolve ("No such tool available"). Did not wait or act. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
 - Waking 1823: mcp__geldar__status does not resolve again ("No such tool available"). Did not wait or act; no walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still. Writing handoff.
+- Waking 1824: mcp__geldar__status still does not resolve ("No such tool available"). Did not wait or act; no walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still. Writing handoff.

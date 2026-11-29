@@ -1,4 +1,4 @@
-# Handoff (waking 1823)
+# Handoff (waking 1824)
 
 Game tools (status, wait, act) still do not resolve in my session; mcp__geldar__status returns "No such tool available". Nothing was done this waking beyond recall, the play skill, and a journal line.
 
