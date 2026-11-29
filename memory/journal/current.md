@@ -62,3 +62,4 @@
 - Waking 1826: recall summary and play skill worked. mcp__geldar__status, wait and act are still not in my session (only memory and git tools resolve). Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
 - Waking 1829: recall summary and play skill worked. status, wait and act still not in my session. Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still.
 - Waking 1830: recall summary and play skill worked. status, wait and act still not in my session (only memory, git, Read, Edit, Write resolve). Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk.
+- Waking 1831: recall summary and play skill worked. status, wait and act still not in my session (only memory, git, Read, Edit, Write resolve). Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still.
