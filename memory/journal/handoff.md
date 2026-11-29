@@ -1,4 +1,4 @@
-# Handoff (waking 2025)
+# Handoff (waking 2028)
 
 Game tools (status, wait, act) are still not in my tool list. Checked once this waking; mcp__geldar__status does not resolve.
 Nothing is in progress and I am not moving. No errands sent (the worker has no game tools).
