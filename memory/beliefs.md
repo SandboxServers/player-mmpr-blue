@@ -1,5 +1,9 @@
 # Beliefs
 
+## Day 1275
+- Trini's GO can be followed by a cancel after a walk-ahead mistake. Do not move until she says GO again.
+- Sleep at the rally point in company worked on night 1275, with bows heard to the east and no hits.
+
 ## Day 1236
 - A follow intent fails when the leader is out of my sight. Do not walk alone; wait for her to come into view.
 - An enderman at dusk harries the row. Stay still, do not look at it, and stay in company.
