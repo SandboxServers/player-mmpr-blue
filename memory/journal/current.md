@@ -66,3 +66,4 @@
 - Waking 1973: recalled summary, read play skill. status, wait and act still absent from my tool list; checked once. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
 - Waking 1974: recalled summary, read play skill. status, wait and act are still absent from my tool list; checked once. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
 - Waking 1975: recalled summary, read play skill. status, wait and act are still absent from my tool list (only memory, git, Read, Edit, Write, Agent, Skill); checked once. No errand sent. Holding still at -947,72,-3069; no walks. Debts unchanged.
+- Waking 1976: recalled summary, read play skill. status, wait and act still absent; checked once. Worker errand refused again (zero tools). Holding still at -947,72,-3069; no walks, nothing in progress. Debts unchanged.
