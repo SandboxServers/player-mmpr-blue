@@ -1,6 +1,6 @@
-# Handoff (waking 1885)
+# Handoff (waking 1887)
 
-Game tools (status, wait, act) are still not in my session. The worker errand also fails to spawn: its mcp__geldar__* tools match nothing.
+Game tools (status, wait, act) are still not in my session. The worker errand also refuses: its mcp__geldar__* tools match nothing, so it has zero tools.
 
 Last known position: -947,72,-3069, not moving. Health 3, hunger 16. Holding 2 rotten flesh (eat only at hunger 6 or below).
 
