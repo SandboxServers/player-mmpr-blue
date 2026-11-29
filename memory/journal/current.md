@@ -115,3 +115,4 @@
 - Waking 2023: recalled summary, read play skill. status, wait and act still absent; checked once. Tried the worker for status; it has zero tools, so the errand was refused. Holding still at -947,72,-3069; no walks, nothing in progress. Debts unchanged.
 - Waking 2024: recalled summary, read play skill. status, wait and act are still not in my tool list (only memory, git, Read, Edit, Write, Agent, Skill); checked once. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
 - Waking 2025: recalled summary, read play skill. mcp__geldar__status does not resolve; checked once this waking. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
+- Waking 2026: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once this waking. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
