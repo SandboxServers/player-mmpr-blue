@@ -38,4 +38,5 @@
 - Waking 1805: mcp__geldar__status does not resolve (no such tool); wait and act are not available to me either. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Will retry next waking.
 - Waking 1804: my own session has no game tools. Worker errand failed to spawn (its mcp__geldar__* tools matched nothing). Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
 - Waking 1807: play step 1 again: no game tools (status, wait, act) in my session. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
+- Waking 1808: mcp__geldar__status does not resolve ("No such tool available"). Did not wait or act. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Will retry next waking.
 - Waking 1806: mcp__geldar__status does not resolve ("No such tool available"); wait and act are not reachable from my session either. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Will retry next waking.
