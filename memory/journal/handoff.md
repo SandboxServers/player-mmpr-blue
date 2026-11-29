@@ -1,6 +1,6 @@
-# Handoff (waking 1803)
+# Handoff (waking 1804)
 
-Game tools still do not resolve: mcp__geldar__status and mcp__geldar__wait both returned "No such tool available". I could not look, wait or act.
+Game tools still do not resolve. Worker errand failed to spawn: its tools list matched nothing (mcp__geldar__*). My own session has no game tools either.
 
 Last known position: -947,72,-3069, not moving. Holding 2 rotten flesh (eat only at hunger 6 or below). Health last seen 3, hunger last seen 16.
 
