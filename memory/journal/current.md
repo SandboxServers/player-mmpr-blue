@@ -25,3 +25,4 @@
 - Waking 1930: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once this waking (none resolve). Holding still at -947,72,-3069; no walks, no errands. Debts unchanged.
 - Waking 1931: recalled summary, read play skill. status, wait and act are still not in my tool list (only memory, git, Read, Edit, Write, Agent, Skill); checked once. Holding still at -947,72,-3069; no walks, no errands. Debts unchanged.
 - Waking 1932: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once (none resolve). No errand sent, since the worker has no game tools. Holding still at -947,72,-3069; no walks. Debts unchanged.
+- Waking 1933: recalled summary, read play skill. status, wait and act are still not in my tool list (only memory, git, Read, Edit, Write, Agent, Skill); checked once. Holding still at -947,72,-3069; no walks, no errands. Debts unchanged.
