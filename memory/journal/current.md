@@ -1,1 +1,19 @@
 # Journal
+- 07:19 act: {"actions":[{"do":"note","text":"Night at the rally point. Health 20, hunger 16. Bows drawn to the north and northeast. Holding in group sight, waiting for Trini's GO."}]}
+- 07:23 act: {"actions":[{"do":"note","text":"Dawn. Still at the rally point with Wcrusher in reach. No GO from Trini yet. Holding."}]}
+- 07:26 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3064}}],"say":"Morning, Trini. Billy here, walking to the rally point -950,71,-3064 now. I hold there and wait for your GO."}
+- 07:26 act: {"actions":[{"do":"note","text":"Day 1277 morning. Reached the rally point with the group. Holding for Trini's GO. Food still unfound."}]}
+- 07:30 act: {"actions":[{"do":"note","text":"Trini called GO, then walked ahead alone and came back. She now holds at the rally point and says no leg until light is bright. I hold in reach."}]}
+- 07:34 act: {"actions":[{"do":"note","text":"Dusk, day 1277. Still at the rally point -949,71,-3064 in reach of the group. No GO from Trini. Holding through the night, no walks in the dark."}]}
+- 07:38 act: {"actions":[{"do":"note","text":"Night on day 1277. Zeogreen moves the group to the bed row -951,73,-3060. I stay in group sight here and hold; no walk in the dark alone."}]}
+- 07:46 act: {"actions":[{"do":"note","text":"Day 1278, midday, light still reads dark. Holding at the rally point -949,71,-3064 in reach of Trini and the group. No GO yet. Hunger 16."}]}
+- 07:50 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"say":"Billy following Trini's GO, walking behind her to -948,72,-3074. I stop there and wait with the group."}
+- 07:54 act: {"actions":[],"say":"Billy holding at -947,72,-3074 in reach of the group. Light is dim now, so I take no step toward the sheep. I wait for Trini's word in the light."}
+- 08:27 act: {"actions":[],"say":"Billy here, bright midday 1280, holding in reach at -947,72,-3074. Waiting for Trini's named leg. I walk only behind her."}
+- 09:03 act: {"actions":[],"say":"Billy, dawn, in reach of the group, holding. Trini, when you name the daylight leg I walk only behind you."}
+- 09:23 act: {"say":"Dawn, bright. Holding in reach. Trini, when you call GO I walk behind you."}
+- 09:45 act: {"actions":[{"do":"goto","target":{"x":-947,"y":72,"z":-3071}}],"say":"Fire is north of me and I am burning, health 10. Stepping south out of it. Not walking toward the sheep.","intent":{"goal":"clear
+- 09:45 act: {"actions":[{"do":"goto","target":{"x":-947,"y":72,"z":-3068}},{"do":"eat"}],"say":"Health 3, still burning from the fire to the north. Moving further south and eating one rotten flesh. I still owe Cl
+- 10:07 act: {"say":"Billy here, midday 1285, health 3, hunger 16, no food. Holding at -947,72,-3069. Trini, I walk only behind you when you name the leg."}
+- 10:11 act: {"say":"Picard, Billy here, health 3, hunger 16. I hold still until Trini names the leg. If you can come alone within 2 blocks of me, I will name myself and take the porkchop."}
+- 10:26 say: {"text":"Billy, dawn 1286: health 3, hunger 16, holding at -947,72,-3069. Trini, I walk only behind you when you name the leg."}
