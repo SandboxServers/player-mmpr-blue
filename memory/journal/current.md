@@ -1,5 +1,6 @@
 # Journal
 
+- Waking 2020: recalled summary, read play skill. mcp__geldar__status does not resolve; checked once this waking. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks, nothing in progress. Debts unchanged.
 - Waking 2011: recalled summary, read play skill, checked the list once: status, wait and act are still absent (only memory, git, Read, Edit, Write, Agent, Skill). No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
 
 - Waking 1908: recalled summary and played. status, wait and act are still not in my tool list (only memory, git, Read, Edit, Write, Agent, Skill). I cannot see or act in the world. Holding still at last known -947,72,-3069; no walks, no errands. Debts unchanged.
