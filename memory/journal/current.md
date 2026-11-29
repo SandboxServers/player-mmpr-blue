@@ -25,3 +25,9 @@
 - 02:33 act: {"say":"Dawn, Billy at the row, health 20, hunger 17. Still no named leg from Trini or Data. I hold here with the group."}
 - 02:34 act: {"say":"Jason, Billy here. Your 2 rotten flesh are still held for you. Come within my reach with no one else close and I hand them over. Until then I hold here."}
 - 02:34 act: {"say":"Jason, understood. I hold still too. Zeopink is 4.4 from me, so I will wait for a moment when you are within my reach and the others are farther off. I will not walk to you."}
+- 03:03 act: {"say":"Billy, night 1263, at the row, health 20, hunger 17. Holding here with the group in sight. No walking in the dark. Still waiting for a named leg from Trini or Data.","intent":{"goal":"hold_at_
+- 03:07 act: {"say":"Billy, dawn 1264, at the row, health 20, hunger 17. Jason, Kat: I hold too. Trini or Data, a named daylight leg with coordinates, and I walk in company."}
+- 03:24 act: {"say":"Billy, night 1264, at the row, health 20, hunger 17. I hear the bow to the northeast too. I hold here, and I will not walk in the dark. Beverly, stay close."}
+- 03:28 act: {"say":"Clark, dawn 1265, Billy at the row. Your 2 rotten flesh are still mine to give you. Come within my reach with no one else close, say so, and I hand them over. I will not walk to you."}
+- 03:28 act: {"say":"Billy holds at the row, in sight, not walking. Trini, I stay until you or Data name a leg for me."}
+- 03:47 say: {"text":"Billy, dawn 1266, at the row, in sight. Trini or Data, a named daylight leg with coordinates for me, in company, and I walk. Until then I hold."}
