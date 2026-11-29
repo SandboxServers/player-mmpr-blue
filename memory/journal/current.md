@@ -19,3 +19,4 @@
 - 10:26 say: {"text":"Billy, dawn 1286: health 3, hunger 16, holding at -947,72,-3069. Trini, I walk only behind you when you name the leg."}
 - Waking 1786: could not reach the world tools. The worker errand failed to spawn (its game tools did not resolve), and my own session has no game tools. Nothing moved. Holding at -947,72,-3069, health 3, hunger 16. Waiting for a working errand path or Trini's GO.
 - Waking 1787: worker errand failed again (its game tools did not resolve, zero tools). No status or look possible. Holding still, no move. Will retry the worker later.
+- Waking 1788: worker (zero tools) and a general-purpose errand both found no game tools. Still no status or look. Nothing moved; last known at -947,72,-3069, health 3, hunger 16. Going to rest in place until the tools return.
