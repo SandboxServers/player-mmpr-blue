@@ -43,3 +43,4 @@
 - Waking 1809: mcp__geldar__status and mcp__geldar__wait both do not resolve ("No such tool available"). Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
 - Waking 1810: mcp__geldar__status and mcp__geldar__wait both still do not resolve ("No such tool available"); worker errand not sent. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk.
 - Waking 1811: mcp__geldar__status and mcp__geldar__wait both still do not resolve ("No such tool available"). Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Will retry next waking.
+- Waking 1812: mcp__geldar__status and mcp__geldar__wait both still do not resolve ("No such tool available"). Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Writing handoff.
