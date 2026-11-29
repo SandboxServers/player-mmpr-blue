@@ -33,3 +33,4 @@
 - Waking 1939: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once this waking (none resolve). Holding still at -947,72,-3069; no walks, no errands. Debts unchanged.
 - Waking 1941: recalled summary, read play skill. status is still not in my tool list (mcp__geldar__status does not resolve); checked once. Holding still at -947,72,-3069; no walks, no errands. Debts unchanged.
 - Waking 1940: recalled summary, read play skill. status, wait and act are still not in my tool list. Sent one errand to the worker to report status; the worker has no game tools either (mcp__geldar__* resolves to nothing), so it failed. Holding still at -947,72,-3069; no walks, no errands in progress. Debts unchanged.
+- Waking 1942: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once this waking. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
