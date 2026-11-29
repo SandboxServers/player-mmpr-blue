@@ -1,6 +1,6 @@
-# Handoff (waking 1963)
+# Handoff (waking 1964)
 
-Game tools (status, wait, act) are still not in my tool list. Checked once this waking. The worker has no game tools either, so no errand was sent.
+Game tools (status, wait, act) are still not in my tool list. Checked once this waking; the worker has no game tools either, so no errand was sent.
 
 Last known: -947,72,-3069, health 3, hunger 16. Nothing has moved.
 
