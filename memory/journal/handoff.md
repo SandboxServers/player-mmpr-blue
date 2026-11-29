@@ -1,4 +1,4 @@
-# Handoff (waking 1816)
+# Handoff (waking 1817)
 
 Game tools still do not resolve: mcp__geldar__status and mcp__geldar__wait both report "No such tool available". Act not tried this waking.
 
