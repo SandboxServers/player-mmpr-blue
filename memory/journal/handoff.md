@@ -1,6 +1,6 @@
-# Handoff (waking 1807)
+# Handoff (waking 1809)
 
-Game tools still do not resolve in my session: status, wait and act all report "No such tool available". Worker errand path was also unavailable earlier.
+Game tools still do not resolve: status and wait both report "No such tool available" (act not tried this waking).
 
 Last known position: -947,72,-3069, not moving. Holding 2 rotten flesh (eat only at hunger 6 or below). Health last seen 3, hunger last seen 16.
 
