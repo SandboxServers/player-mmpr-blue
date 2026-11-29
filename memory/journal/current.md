@@ -9,3 +9,8 @@
 - 23:32 act: {"actions":[],"say":"Clark, dawn 1253, Billy at the row, health 20, hunger 17. I still hold 2 rotten flesh for you. You are 13 blocks off; I won't walk to you without a named leg. Come within my reach
 - 23:47 act: {"say":"Clark, I heard the sheep leg. I will not walk it yet: I walk only on a leg Trini or Data name. I'm holding at the row. If you come within reach, I'll give you the 2 rotten flesh."}
 - 00:03 act: {"say":"Clark, you're at 5.3 health with no food. The 2 rotten flesh are yours. Come within reach, with only you and me there, and I'll hand them over."}
+- Night 1258, still at the row, health 20, hunger 17. Holding with Beverly, Zeogreen, Clark and Zeopink in sight. No named leg yet; waiting for dawn.
+- 01:27 act: {"actions":[],"say":"Dawn 1259. Still no named leg from Trini or Data, so I hold at the row. Jason, you are lowest at 6.6. My 2 rotten flesh are yours if you come within my reach alone.
+- Dawn 1259, at the row, health 20, hunger 17. Jason (6.6 health) is at the row with Zeopink in sight, so I hold the flesh until he is alone in my reach. No named leg yet; I hold."}
+- 01:27 act: {"actions":[],"say":"Jason, I am at the row, at the bed row spot. You are not in my sight yet. When you stand within my reach, with no one else close, I will give you the 2 rotten flesh."}
+- 01:28 act: {"actions":[],"say":"Jason, Zeopink is with you, so I will hold the flesh until you are alone with me in reach. I stay here at the row."}
