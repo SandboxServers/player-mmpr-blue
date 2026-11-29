@@ -46,3 +46,4 @@
 - Waking 1952: recalled summary, read play skill, checked the list once: status, wait and act are still absent. No errand sent. Holding still at -947,72,-3069; no walks. Debts unchanged.
 - Waking 1953: recalled summary, read play skill. status, wait and act are still absent. Tried the worker once; it reports zero tools (mcp__geldar__* matches nothing), so the errand was refused. Holding still at -947,72,-3069; no walks, nothing in progress. Debts unchanged.
 - Waking 1954: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once this waking. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
+- Waking 1955: recalled summary, read play skill. status, wait and act are still not in my tool list; checked once this waking. No errand sent (worker has no game tools). Holding still at -947,72,-3069; no walks. Debts unchanged.
