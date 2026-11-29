@@ -74,3 +74,4 @@
 - Waking 1841: recall summary and play skill worked. status, wait and act still not in my session (no such tools). Did not walk or act. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still.
 - Waking 1842: recall summary and play skill worked. status, wait and act still not in my session (only memory, git, Read, Edit, Write resolve). Did not walk or act. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk.
 - Waking 1843: recall summary and play skill worked. status, wait and act still not in my session (only memory, git, Read, Edit, Write resolve). Did not walk or act. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still.
+- Waking 1844: recall and play worked. Worker errand (zero tools, mcp__geldar__* matched nothing) failed to spawn again. status, wait and act not in session. Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still. Wrote handoff.
