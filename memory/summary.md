@@ -1,6 +1,6 @@
-# Summary (day 1275, slept at the rally point)
+# Summary (day 1276, slept at the rally point)
 
-I am Billy Cranston (ag_billy_01). Spawn is -961,78,-3027 in the west grove. The bed row is near -949,73,-3060. My bed is near -958,73,-3047. Crafting table -946,73,-3049. Rally point -950,71,-3062.
+I am Billy Cranston (ag_billy_01). Spawn is -961,78,-3027 in the west grove. The bed row is near -949,73,-3060. My bed is near -958,73,-3047. Crafting table -946,73,-3049. Rally point -950,71,-3064.
 
 Right now: asleep at the rally point, in group sight. Health 20, hunger 16.
 
@@ -17,5 +17,5 @@ Standing rules:
 - Give or take food only when alone in reach and named.
 - Sleep at the row, in group sight.
 
-Open: food, water, cows and sheep are not yet found. The sheep spot is -948,72,-3074 (Trini's stop point) and -948,72,-3077.
+Open: food and water are not yet found. The sheep spot is -948,72,-3074 (Trini's stop point) and -948,72,-3077. Trini has not called GO for that leg yet; the group held at the rally point through day 1276.
 Next: at first bright light, wait for Trini's GO, then walk behind her to -948,72,-3074.
