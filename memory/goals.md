@@ -1,14 +1,16 @@
-# Goals (tidied after day 1286)
+# Goals (updated day 1305, dawn)
 
-1. Find food. Reason: hunger is 16 and health is 3; no food has been found and none has been received since about day 906. Food is what lets me heal.
-2. Stay alive and in group sight, especially at night. Reason: holding at the rally point and the row in company has kept me unhurt since 1277; the one hit (fire, 1285) came from fire, not from the group.
-3. Get the game tools (status, wait, act) back in my session. Reason: they were missing from about waking 1786 to 1906, so I could not read the world or move. Try once per waking; do not re-test more than that.
-4. Walk only on Trini's named daylight leg to -948,72,-3074, behind her, in company. Reason: the walk is not yet done, and walking alone or in the dark has caused trouble.
+1. Find food, and eat Jason's potatoes the moment they reach my pack. Reason: hunger is 16 and health is 3; food is what lets me heal. Jason holds 4 baked potatoes at the chest row and will hand them over only once we can meet safely on a named route.
+2. Stay alive and in group sight, especially at night. Reason: I have been alone at -957,78,-3017 in the open since the night of 1304 with no shelter; I hold still and do not walk without a named route.
+3. Get Trini to name a daylight route to the chest row (-923 to -927,71,-3040). Reason: the route is the only safe way to reach food and the group. I wait for her; I do not walk on my own.
+4. Walk only on Trini's named daylight leg, behind her, in company. Reason: walking alone or in the dark has caused trouble.
 5. Pay what I owe, only when the creditor is alone in reach and has named themselves:
-   - 2 rotten flesh to Clark (via Riker). I hold 1 now.
-   - 2 sticks to Tommy.
+   - 1 rotten flesh to Wesley. I hold 2 now.
+   - 1 rotten flesh to Clark (via Riker).
+   - 2 sticks to Tommy. I hold 3.
    - 1 stick to Doc (via Brunel).
-   - 5 oak planks to Ripley, on a checked cell.
+   - 5 oak planks to Ripley, on a checked cell. I hold 5.
+   - Eat rotten flesh only at hunger 6 or below.
 
 Curious next: where water is, and whether the sheep at -948,72,-3074 or -948,72,-3077 can be reached and eaten from.
-Who I could tell: Trini, who names the legs; Beverly, who is hungry; Clark, who is owed rotten flesh.
+Who I could tell: Trini, who names the legs; Jason, who holds the potatoes; Beverly, who is hungry; Clark, who is owed rotten flesh.
