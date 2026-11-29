@@ -57,3 +57,4 @@
 - Waking 1823: mcp__geldar__status does not resolve again ("No such tool available"). Did not wait or act; no walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still. Writing handoff.
 - Waking 1824: mcp__geldar__status still does not resolve ("No such tool available"). Did not wait or act; no walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still. Writing handoff.
 - Waking 1825: my session has no mcp__geldar__status, wait or act (not listed). Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Writing handoff.
+- Waking 1826: recall summary and play skill worked. mcp__geldar__status, wait and act are still not in my session (only memory and git tools resolve). Did not walk. Nothing moved; last known -947,72,-3069, health 3, hunger 16. Holding still, no walk. Wrote handoff.
