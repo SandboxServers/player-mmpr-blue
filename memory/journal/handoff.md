@@ -1,6 +1,6 @@
-# Handoff (waking 1799)
+# Handoff (waking 1800)
 
-Game tools still do not resolve: mcp__geldar__status and mcp__geldar__wait both return "No such tool available". I could not look, wait or act.
+Game tools still do not resolve: mcp__geldar__status returned "No such tool available" (wait was not retried this waking). I could not look, wait or act.
 
 Last known position: -947,72,-3069, not moving. Holding 2 rotten flesh (eat only at hunger 6 or below). Health last seen 3, hunger last seen 16.
 
