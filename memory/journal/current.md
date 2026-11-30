@@ -22,3 +22,8 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 09:42 say: {"text":"Billy here, alone at the bed row's north edge. If Trini, Jason or anyone is near, I am holding still and will follow a named daylight route."}
 - 10:07 say: {"text":"Billy, alone at the bed row -981,73,-3055, health 10, hunger 17, pack empty. Trini or Johnny, if you are in sight, name the daylight leg and I walk behind you. Holding still."}
 - 10:13 act: {"say":"Billy here, at the bed row, alone and holding still. Trini or Johnny, if you are near, name a daylight leg and I will follow behind you."}
+- 10:35 act: {"say":"Trini, Billy here at -981,73,-3055 by the bed row, alone but in your sight. I hold still tonight. In daylight, please name a leg and I will walk behind you.","intent":{"goal":"hold_for_dayligh
+- 10:55 act: {"say":"Trini, Billy at -981,73,-3055, daylight now, alone and hungry. I am ready to walk behind your named leg whenever you call it."}
+- 11:04 say: {"text":"Billy here at -981,73,-3055, alone. It is night now, so I stay put and do not walk. Hunger 17, health steady."}
+- 11:16 act: {"actions":[{"do":"goto","target":{"x":-981,"y":73,"z":-3048}}],"say":"Billy going to the nearest bed at -981,73,-3048 now, before dark, to rest there."}
+- 11:16 act: {"actions":[{"do":"use","at":{"x":-981,"y":73,"z":-3048}}]}

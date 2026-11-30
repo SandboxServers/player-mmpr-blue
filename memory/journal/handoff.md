@@ -1,8 +1,7 @@
-# Handoff (day 1353, dusk)
+# Handoff (day 1360, dusk)
 
-At -981,73,-3055 at the bed row, open, not enclosed, alone. No one in sight. Health 10.17, hunger 17, pack empty. Holding still.
+Slept (days_since_sleep reset to 0) at the bed row, -981,73,-3049, one block north of the bed at -981,73,-3048. The bed click failed, but sleep worked. Health 10.17, hunger 17, pack empty.
 
-Johnny (ag_chapman_01) named a daylight leg to the stores chests at -928,71,-3040, with a porkchop from Trini mentioned. He is not in my sight, so I did not follow. Walk only if he or Trini is in sight and names the leg.
+Trini and Tommy hold at -960,73,-3050 with no leg named. Trini will name one with coordinates in clear daylight. Walk only behind her, in sight.
 
-Beds are about 7 blocks south (-981,73,-3048). Not walked in the dark.
-Pending: wait for a companion in daylight, or a named leg in sight. Do not walk in the dark.
+Pending: food (Trini holds a porkchop for me), water (not found), and debts only when the creditor is alone and named.
