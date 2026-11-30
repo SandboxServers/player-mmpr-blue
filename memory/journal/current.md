@@ -27,3 +27,5 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 11:04 say: {"text":"Billy here at -981,73,-3055, alone. It is night now, so I stay put and do not walk. Hunger 17, health steady."}
 - 11:16 act: {"actions":[{"do":"goto","target":{"x":-981,"y":73,"z":-3048}}],"say":"Billy going to the nearest bed at -981,73,-3048 now, before dark, to rest there."}
 - 11:16 act: {"actions":[{"do":"use","at":{"x":-981,"y":73,"z":-3048}}]}
+- 11:17 act: {"say":"Trini, I heard your leg. I am at -981,73,-3049 with nothing in my pack. I will walk only behind you once you are in sight."}
+- 11:23 act: {"say":"Billy, midday 1360, still at -981,73,-3049, alone and not in sight of the group. I did not join Trini's leg because I cannot see her. Trini, if you pass back into my sight, I will follow behin
