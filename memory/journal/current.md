@@ -3,3 +3,4 @@ Waking 2041: still alone at the bed row, -981,73,-3055, daylight, dim light, hea
 - Dusk now, still alone, no events. Not walking in the dark. Holding still and waiting for morning or for someone in sight.
 - Night passed at the bed row, no events. Morning 1347, still alone, health 10.17, hunger 17. Still holding for Trini's named leg or someone in sight.
 - 06:35 say: {"text":"Billy here, still at the bed row, alone in daylight. Trini, if you can see this, I am waiting for a named daylight leg to the chest row. Holding still until then."}
+- 07:00 say: {"text":"Billy here, at the bed row, alone, health steady. If Trini or anyone in the group is near, I'm holding still and will walk only on a named daylight leg."}
