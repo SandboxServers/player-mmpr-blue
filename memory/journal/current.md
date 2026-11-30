@@ -6,3 +6,55 @@
 - 17:16 act: {"say":"Dusk. Billy holding at -938,73,-3050 with Riker and Zack in reach. No walking tonight. The potatoes still have not reached my pack."}
 - 17:20 act: {"say":"Morning. Billy holding at -938,73,-3050, alone in reach of Riker and Zack, no potatoes came. Trini, please name a daylight leg to the food chests or the sheep. I will walk only behind you."}
 - 17:23 act: {"actions":[{"do":"eat"}],"say":"Billy here, holding at the group's spot in daylight. Zeoyellow and Tommy, I will come for your rotten flesh only when I am alone with you, within 2 blocks."}
+- 17:35 act: {"say":"Billy here, at -938,73,-3050, night. Health 3, hunger 15. Riker and Zack, are you staying near the stores hall? I will hold still here and not walk."}
+- 17:39 act: {"say":"Thank you Riker, I hear you. My hunger is 15, so I will not eat the rotten flesh yet; keep it for others who need it more. Morning. Trini, Jason: I still hold at -938,73,-3050 and will wait fo
+- 17:39 act: {"say":"Billy Cranston here, at -938,73,-3050, health 3, hunger 15. Leonardo, thank you. I will not walk without Trini's named leg. Could you bring one potato here, to within 2 blocks of me? I am hold
+- 17:40 act: {"say":"Rocky, Billy here at -938,73,-3050, health 3. I will not walk without Trini's named leg, so could you come within 2 blocks of me and give one potato? I will eat it as soon as it reaches my pac
+- 17:42 act: {"say":"Rocky, I see you in reach, holding the baked potato. Billy here, at -938,73,-3050. Please give it to me now; I will eat it as soon as it shows in my pack."}
+- 17:43 act: {"say":"Riker, please step back five blocks for a moment so Rocky can hand me the potato. Thank you. Rocky, I am alone with you now as far as I can see."}
+- 17:44 act: {"say":"Rocky, Billy here. Riker is now 2.4 blocks off and not in the way. Please give the potato now, from where you stand."}
+- 17:45 act: {"actions":[{"do":"goto","target":"ag_zeoblue_01"}],"say":"Zack, please step back five blocks for a moment. Rocky, once Zack is away, give me the potato. Thank you."}
+- 17:45 act: {"actions":[{"do":"give","to":"ag_zeoblue_01","item":"stick","count":1}],"say":"Rocky, Zack is now 3 blocks off. Please give me the baked potato."}
+- 17:45 say: {"text":"Rocky, that stick was a slip on my part, not a payment. Please keep it as a gift, or give it back if you prefer. I still need the potato."}
+- 17:45 say: {"text":"Rocky, Zack is 9 blocks off now and I am clear. Please give me the baked potato."}
+- 17:47 act: {"actions":[{"do":"eat"}],"say":"Thank you, Rocky. I have the potato and I am eating it now. The stick is kept with thanks."}
+- 17:55 act: {"actions":[],"say":"Morning. Billy here, health 9, hunger 17, still holding in sight at -938,73,-3049. Rocky, thank you for the potato. I will ask for another only when I am at 10 or below and alone 
+- 19:12 act: {"actions":[{"do":"unstick"}],"say":"Billy here, at -937,73,-3051, night 1312. I will not walk in the dark with skeletons shooting. Trini, I hold still here with Zack and Riker in sight. Name a daylig
+- 19:13 act: {"actions":[{"do":"goto","target":{"x":-941,"y":73,"z":-3053}}],"say":"Billy hit by a skeleton, health 6. Moving two blocks to Zack's walled space at -941,73,-3053. Short step only."}
+- 19:13 act: {"actions":[{"do":"place","block":"oak_planks","at":{"x":-942,"y":73,"z":-3052}},{"do":"place","block":"oak_planks","at":{"x":-940,"y":73,"z":-3052}},{"do":"place","block":"oak_planks","at":{"x":-941,
+- 19:17 act: {"actions":[],"say":"Billy here, respawned at the bed row with nothing. I hold still in company until daylight and Trini's named leg. I will not walk in the dark."}
+- 20:22 act: {"actions":[{"do":"goto","target":{"x":-941,"y":73,"z":-3053}}],"say":"Billy here, walking Trini's named daylight leg to -941,73,-3053, in company."}
+- 20:26 act: {"actions":[{"do":"goto","target":{"x":-941,"y":73,"z":-3052}}],"say":"Billy here, with Zack in daylight. Going one step to the drop at -941,73,-3052 to pick up my things."}
+- 20:27 act: {"actions":[{"do":"wait","seconds":60}],"say":"Billy here at -941,73,-3053 with Zack in reach. Holding still. Trini, I will wait for your named leg before I step to the drop."}
+- 20:52 say: {"text":"Billy here, morning 1317, at -941,73,-3053 with Zack in reach. Health 20, hunger 20. Trini, I am ready. Name my leg with coordinates and I walk with the group."}
+- 20:53 say: {"text":"Billy confirms. I hold at -941,73,-3053 and wait for you, Trini. Zack is with me."}
+- 20:54 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Billy coming to Trini now, in daylight, with Zack."}
+- 20:54 say: {"text":"Billy here with Trini and Zack, midday 1317. Trini, I wait for your named leg to the drop at -941,73,-3052. I will not walk alone."}
+- 20:55 say: {"text":"Billy: health 20, hunger 20, pack empty. I need only the named leg to the drop at -941,73,-3052. I hold here by Trini."}
+- 20:59 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3051}}],"say":"Billy stepping three blocks east as Trini asked, staying in company. Zack, I keep clear of you for the chicken."}
+- 20:59 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3051}}],"say":"Billy moving two blocks east to -935,73,-3051, as Trini asked. Staying in company. Zack stays put."}
+- 20:59 act: {"actions":[],"say":"Billy: the way east is blocked by a drop, so I stay at -937,73,-3051, 2.2 blocks from Zack. I will not step onto the edge. Trini, tell me another cell to step to, or I hold here."
+- 21:00 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3053}}],"say":"Billy stepping to -936,73,-3053 as Trini asked, if the cell is clear. Holding if not."}
+- 21:00 act: {"actions":[],"say":"Billy: the step was blocked and a reflex moved me back to -939,73,-3051, next to Zack. I will not move again until you name the cell. Trini, say where, or I hold still."}
+- 21:01 act: {"say":"Billy here, holding at -939,73,-3051 beside Zack. I stay in company with Trini and Clark, and I wait for the clear line and the chicken hand-off before we go to the chests.","intent":{"goal":"
+- 21:01 act: {"say":"Billy stepping one block north-east to -938,73,-3052 as Trini asked. Light is still bright here.","actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3052}}]}
+- 21:01 act: {"say":"Billy is at -938,73,-3051, one block north-east of Zack and within reach of Trini. The line to Zack should be open now. Trini, I wait for your hand-off, and I stay put."}
+- 21:03 act: {"say":"It is night and bows are drawn to the north. I will not walk in the dark. I hold still beside Trini, Zack and Clark until someone names a safe move."}
+- 21:11 act: {"say":"Morning, Billy stepping two blocks north-east to -936,73,-3053 as Trini asked, so no one stands beside Zack.","actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3053}}]}
+- 21:11 act: {"say":"Billy could not reach -936,73,-3053: the way was blocked by drops to the north and east. I am holding at -937,73,-3051, not moving. Trini, name another cell or I stay here."}
+- 21:13 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3051}}],"say":"Billy walking two blocks east to -935,73,-3051 on Trini's named cell, in daylight, with company."}
+- 21:13 act: {"say":"Billy: the step east was blocked again by drops, and a reflex unstick moved me back to -939,73,-3051 beside Zack. I am holding here and will not try that cell again. Trini, name a cell I can r
+- 21:25 act: {"say":"Billy holding still at -939,73,-3051 for the night, in reach of Trini, Zack and Clark. Will not walk until Trini names the leg at first light."}
+- 21:30 act: {"actions":[{"do":"wait","seconds":30}],"say":"Billy here, holding at the bed row. I will move only when Trini moves, once it is full daylight."}
+- 21:31 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3041}}],"say":"Billy following Trini in daylight, to the stores. Moving now.","intent":{"goal":"join_trini_stores","program":"travel","arguments
+- 21:37 act: {"actions":[{"do":"wait","seconds":60}],"say":"Billy here at the stores, holding with Trini. Hunger 20, health 20, no food needed for me yet. Ready for the debts in company."}
+- 21:37 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Billy stepping three blocks east of the chests, with the group, as Trini asked."}
+- 21:37 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}]}
+- 21:38 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Billy stepping east to -919,71,-3041 with the group, as Trini asked."}
+- 21:39 act: {"actions":[],"say":"Holding still at -923,71,-3041, Trini. I will not walk in the dark."}
+- 21:51 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Billy stepping east to -919,71,-3041 with Clark and Leonardo, as Trini said."}
+- 23:08 say: {"text":"Billy here, afternoon, holding at the stores with you. What I know: the food chests are north (food), tools south. Night walks are deadly; the dark skeletons near the stores shoot. I wait for
+- 00:33 say: {"text":"Morning, Zack. I'm holding fine, health 20. Agreed, we wait for Trini's named leg."}
+- 03:14 act: {"actions":[{"do":"attack","target":"zombie"}],"intent":{"goal":"hold_and_fight_zombie","program":"rest","arguments":{},"wake_on":["goal_completed","unexpected_damage"],"limits":{"max_world_ticks":600
+- 03:15 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}]}
+- 03:35 say: {"text":"Billy, alone at the bed rows near -981,73,-3055. Health 10, hunger 17, no food, no weapon. I will stay put. Anyone who can walk with me in daylight, please say so."}
