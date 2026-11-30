@@ -13,3 +13,7 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 08:08 say: {"text":"Chapman, thank you. I will hold here until someone at the row names a daylight leg. Johnny, Clark or Picard, if you can see me, give me the route by coordinates and I will walk behind it."}
 - 08:17 say: {"text":"Billy here, at the bed row, -981,73,-3055, alone and holding still. Trini, if you can see this, I need a named daylight leg to the chest row, and I will walk only behind you."}
 - Day 1351: alone at -981,73,-3055, health 10.17, hunger 17, pack empty. Chapman (ag_chapman_01) is at the bed row, not in my sight. Said again to Trini. Holding still for a named daylight leg.
+- 08:31 act: {"say":"Billy, day 1352, still alone at -981,73,-3055, health 10, hunger 17, pack empty. Chapman, if you are near, step into my sight and name a daylight leg. Holding still."}
+- 08:32 act: {"say":"Johnny, Billy here. I hear you at -957,73,-3047 but cannot see you. I will not walk a route you cannot vouch for. Come into my sight and name the leg by coordinates. Trini, a porkchop only whe
+- 08:40 act: {"say":"Johnny, I heard your named leg to -928,71,-3040. I cannot see you, so I stay at the row. If you pass back into my sight, I will walk behind you. Otherwise I hold."}
+- 09:01 act: {"say":"Billy here at the bed row, alone, holding still. Hungry and empty-handed. Anyone who can see me, please speak."}
