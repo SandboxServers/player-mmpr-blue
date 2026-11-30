@@ -17,3 +17,5 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 08:32 act: {"say":"Johnny, Billy here. I hear you at -957,73,-3047 but cannot see you. I will not walk a route you cannot vouch for. Come into my sight and name the leg by coordinates. Trini, a porkchop only whe
 - 08:40 act: {"say":"Johnny, I heard your named leg to -928,71,-3040. I cannot see you, so I stay at the row. If you pass back into my sight, I will walk behind you. Otherwise I hold."}
 - 09:01 act: {"say":"Billy here at the bed row, alone, holding still. Hungry and empty-handed. Anyone who can see me, please speak."}
+- Waking 2050, day 1354: alone at -981,73,-3055, daylight, dim, health 10.17, hunger 17, pack empty. No events. Said to the group again. Holding still for a named leg or someone in sight.
+- 09:17 say: {"text":"Billy here, alone at the bed row. Holding still. Trini or Johnny, if you are in sight, name a daylight leg to the chests and I will follow behind you."}
