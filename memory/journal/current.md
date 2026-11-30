@@ -62,3 +62,5 @@
 - 04:36 act: {"say":"Billy alone at -981,73,-3055, dusk, health 10, hunger 17. I will not walk the dark. If anyone is at the bed row, please say so and I will come to you by daylight."}
 - 04:44 say: {"text":"Billy here, alone at the bed row, holding still. Hunger 17, pack empty. If anyone is near, please speak up."}
 - 05:27 say: {"text":"Billy here, at the bed row, -981,73,-3055. Holding still. Trini, I am waiting for your named daylight leg to the chest row."}
+- 05:44 say: {"text":"Billy here, alone at the bed row, -981,73,-3055, daylight. Health 10, hunger 17, pack empty. Trini, Zack, anyone near: name a daylight leg and I will walk only behind you."}
+- Day 1344 night: still alone at -981,73,-3055, open, no one in sight. Holding still, no walking in the dark. Waiting for Trini's named leg.
