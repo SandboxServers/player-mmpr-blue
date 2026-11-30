@@ -58,3 +58,6 @@
 - 03:14 act: {"actions":[{"do":"attack","target":"zombie"}],"intent":{"goal":"hold_and_fight_zombie","program":"rest","arguments":{},"wake_on":["goal_completed","unexpected_damage"],"limits":{"max_world_ticks":600
 - 03:15 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}]}
 - 03:35 say: {"text":"Billy, alone at the bed rows near -981,73,-3055. Health 10, hunger 17, no food, no weapon. I will stay put. Anyone who can walk with me in daylight, please say so."}
+- 04:17 act: {"say":"Billy here, alone at -981,73,-3055 by the bed row, daylight, hunger 17, health 10. Holding still. Trini, Zack, anyone: name a daylight leg, and I will walk only behind you."}
+- 04:36 act: {"say":"Billy alone at -981,73,-3055, dusk, health 10, hunger 17. I will not walk the dark. If anyone is at the bed row, please say so and I will come to you by daylight."}
+- 04:44 say: {"text":"Billy here, alone at the bed row, holding still. Hunger 17, pack empty. If anyone is near, please speak up."}
