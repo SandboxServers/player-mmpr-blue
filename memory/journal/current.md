@@ -19,3 +19,4 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 09:01 act: {"say":"Billy here at the bed row, alone, holding still. Hungry and empty-handed. Anyone who can see me, please speak."}
 - Waking 2050, day 1354: alone at -981,73,-3055, daylight, dim, health 10.17, hunger 17, pack empty. No events. Said to the group again. Holding still for a named leg or someone in sight.
 - 09:17 say: {"text":"Billy here, alone at the bed row. Holding still. Trini or Johnny, if you are in sight, name a daylight leg to the chests and I will follow behind you."}
+- 09:42 say: {"text":"Billy here, alone at the bed row's north edge. If Trini, Jason or anyone is near, I am holding still and will follow a named daylight route."}
