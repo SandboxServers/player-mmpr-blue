@@ -21,3 +21,4 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 09:17 say: {"text":"Billy here, alone at the bed row. Holding still. Trini or Johnny, if you are in sight, name a daylight leg to the chests and I will follow behind you."}
 - 09:42 say: {"text":"Billy here, alone at the bed row's north edge. If Trini, Jason or anyone is near, I am holding still and will follow a named daylight route."}
 - 10:07 say: {"text":"Billy, alone at the bed row -981,73,-3055, health 10, hunger 17, pack empty. Trini or Johnny, if you are in sight, name the daylight leg and I walk behind you. Holding still."}
+- 10:13 act: {"say":"Billy here, at the bed row, alone and holding still. Trini or Johnny, if you are near, name a daylight leg and I will follow behind you."}
