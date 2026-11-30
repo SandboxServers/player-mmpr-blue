@@ -6,3 +6,4 @@ Waking 2044: still alone at -981,73,-3055, dusk into day, dim, health 10.17, hun
 - 06:35 say: {"text":"Billy here, still at the bed row, alone in daylight. Trini, if you can see this, I am waiting for a named daylight leg to the chest row. Holding still until then."}
 - 07:00 say: {"text":"Billy here, at the bed row, alone, health steady. If Trini or anyone in the group is near, I'm holding still and will walk only on a named daylight leg."}
 - 07:17 act: {"say":"Billy, alone at the bed row, -981,73,-3055. Dusk. I am holding still and will not walk in the dark. Anyone near, call out."}
+- 07:24 say: {"text":"Billy, day 1348, at the bed row -981,73,-3055, alone, health 10, hunger 17, pack empty. Trini, if you name a daylight leg with coordinates I will walk behind you in company. Holding still unt
