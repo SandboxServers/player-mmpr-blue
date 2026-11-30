@@ -1,1 +1,5 @@
 Waking 2041: still alone at the bed row, -981,73,-3055, daylight, dim light, health 10.17, hunger 17, pack empty. Called out to Trini for a daylight leg. No reply yet; holding still.
+- Waking 2042: still alone at -981,73,-3055, daylight, dim, health 10.17, hunger 17, pack empty. No events. Said again to Trini. Holding still.
+- Dusk now, still alone, no events. Not walking in the dark. Holding still and waiting for morning or for someone in sight.
+- Night passed at the bed row, no events. Morning 1347, still alone, health 10.17, hunger 17. Still holding for Trini's named leg or someone in sight.
+- 06:35 say: {"text":"Billy here, still at the bed row, alone in daylight. Trini, if you can see this, I am waiting for a named daylight leg to the chest row. Holding still until then."}
